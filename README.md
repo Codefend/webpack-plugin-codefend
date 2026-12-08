@@ -152,6 +152,10 @@ Follow the [Webpack example](https://codefend.github.io/docs/examples/webpack) i
 - [All language and build examples](https://codefend.github.io/docs/examples/list)
 - [Vite plugin](https://www.npmjs.com/package/vite-plugin-codefend), [esbuild plugin](https://www.npmjs.com/package/esbuild-plugin-codefend), [Rollup plugin](https://www.npmjs.com/package/rollup-plugin-codefend), and [Webpack plugin](https://www.npmjs.com/package/webpack-plugin-codefend)
 
+## Changelog
+
+See the [changelog](https://codefend.github.io/docs/changelog/webpack).
+
 ## Contributing
 
 Pull requests and bug reports are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md) for development commands and contribution guidelines.
